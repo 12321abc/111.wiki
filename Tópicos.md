@@ -1,3 +1,3 @@
-XNAT Básico
-1.1 - Acesso a projetos | Pedindo acesso a projetos;
-1.2 - Acesso a projetos | Concedendo acesso a projetos.
+XNAT Acesso a projetos
+# 1.1 - Pedindo acesso a projetos;
+# 1.2 - Concedendo acesso a projetos.
